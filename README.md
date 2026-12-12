@@ -39,6 +39,16 @@ END
 
 The group that pushes the running share above 80% falls into “Remaining.” The highlighted share can therefore be slightly below 80%. The calculation counts non-null incident numbers, so repeated IDs can contribute multiple records.
 
+## Employee Performance | District Captains
+
+I built this Tableau view to explore how workload varies across Boston police districts. Selecting a captain in the bubble chart filters the linked views by district. The screenshot shows the selection for **Captain Adam Mammone**.
+
+![Captain Performance Dashboard showing the district selector, weekday and hourly volumes, and hourly shares of shootings and incident records](employee-performance.png)
+
+**When does demand peak?** The selected view shows a sharp spike in records at midnight. The red line also shows a larger share of shootings late in the evening, while the overall incident share declines. Each line uses its own daily total, so the chart compares timing rather than the probability of a shooting.
+
+**How I would use this view.** I would check whether the midnight spike reflects actual event times or a default timestamp, then compare the hourly pattern with shift coverage. The names identify district groupings in the workbook. Assessing individual performance would require verified assignment dates, staffing levels and outcome measures such as response times.
+
 ## Data preparation and checks
 
 - I standardized the timestamp in Excel, recalculated year and month, and checked weekday and hour against the date field.
