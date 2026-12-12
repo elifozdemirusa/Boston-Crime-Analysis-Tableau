@@ -39,6 +39,16 @@ END
 
 The group that pushes the running share above 80% falls into “Remaining.” The highlighted share can therefore be slightly below 80%. The calculation counts non-null incident numbers, so repeated IDs can contribute multiple records.
 
+## Safe City Metric | Where and when incidents are recorded
+
+I linked a Boston density map, a weekday-by-hour heatmap and an offense treemap in Tableau. Selecting an offense group updates the map and heatmap. Selecting a time slot shows where those records cluster and which categories contribute to the total.
+
+![Safe City Metric dashboard with Investigate Person selected, a Boston density map and a weekday heatmap showing hours 00–13](safety-metric.png)
+
+**Why does midnight stand out?** With *Investigate Person* selected, the Wednesday column shows **353 records at 00:00** and **77 at 01:00**. The same drop appears on all seven days. I would check how missing or approximate times were recorded before treating that pattern as evidence of higher activity at midnight.
+
+This static export shows hours 00–13. The metric is recorded volume under the selected filters. It cannot establish how safe a neighborhood is or how likely someone is to experience an incident.
+
 ## Employee Performance | District Captains
 
 I built this Tableau view to explore how workload varies across Boston police districts. Selecting a captain in the bubble chart filters the linked views by district. The screenshot shows the selection for **Captain Adam Mammone**.
